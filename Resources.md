@@ -1,0 +1,1 @@
+* http://svn.php.net/viewvc/php/php-src/trunk/CODING_STANDARDS?view=co
