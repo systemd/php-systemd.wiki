@@ -1,1 +1,1 @@
-* http://svn.php.net/viewvc/php/php-src/trunk/CODING_STANDARDS?view=co
+* <https://github.com/php/php-src/blob/master/CODING_STANDARDS>
